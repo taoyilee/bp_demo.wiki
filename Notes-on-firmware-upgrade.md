@@ -7,5 +7,8 @@ The mobile app is available via [https://itunes.apple.com/us/app/nrf-connect/id1
 
 * Enter DFU (device firmware upgrade) mode     
   1. Power off the board
+![poweroff](https://github.com/taoyilee/bp_demo/blob/add_docs/docs/img/poweroff.jpg =250x)
   2. Hold down the tactile button while powered-off
+![poweroff](https://github.com/taoyilee/bp_demo/blob/add_docs/docs/img/click.jpg =250x)
   3. Power on without releasing the tactile button
+![poweroff](https://github.com/taoyilee/bp_demo/blob/add_docs/docs/img/poweron.jpg =250x)
